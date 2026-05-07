@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#FAF6EF" />
+
+  <title>Brava Coffee &amp; Brunch · Cafetería de especialidad en La Ñora, Murcia</title>
+  <meta name="description" content="Cafetería de especialidad en La Ñora (Murcia). Desayunos cuidados, brunch casero y café de tueste artesano en C. Mayor 71. Abierto cada día." />
+  <meta name="keywords" content="cafetería especialidad, La Ñora, Murcia, desayunos, brunch, café artesano, cafetería La Ñora" />
+  <meta name="author" content="Brava Coffee & Brunch" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Canonical: actualiza al dominio real cuando esté publicado -->
+  <link rel="canonical" href="https://bravacoffee.es/" />
+
+  <!-- Open Graph (Facebook, WhatsApp, LinkedIn) -->
+  <meta property="og:title" content="Brava Coffee & Brunch · La Ñora, Murcia" />
+  <meta property="og:description" content="Donde cada mañana tiene sabor propio. Café de especialidad, desayunos y brunch en C. Mayor 71, La Ñora (Murcia)." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:url" content="https://bravacoffee.es/" />
+  <meta property="og:site_name" content="Brava Coffee & Brunch" />
+  <meta property="og:image" content="https://bravacoffee.es/img/hero.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Interior cálido de Brava Coffee & Brunch" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Brava Coffee & Brunch · La Ñora, Murcia" />
+  <meta name="twitter:description" content="Donde cada mañana tiene sabor propio. Café, desayunos y brunch en C. Mayor 71." />
+  <meta name="twitter:image" content="https://bravacoffee.es/img/hero.jpg" />
+
+  <!-- Fuentes (display=swap evita FOIT y mejora LCP) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Schema.org LocalBusiness para SEO local -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "@id": "https://bravacoffee.es/#cafe",
+    "name": "Brava Coffee & Brunch",
+    "description": "Cafetería de especialidad en La Ñora (Murcia). Desayunos cuidados, brunch casero y café de tueste artesano.",
+    "image": "https://bravacoffee.es/img/hero.jpg",
+    "url": "https://bravacoffee.es/",
+    "telephone": "+34692931174",
+    "priceRange": "1€ – 10€",
+    "servesCuisine": ["Café de especialidad", "Brunch", "Desayunos"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "C. Mayor, 71",
+      "addressLocality": "La Ñora",
+      "addressRegion": "Murcia",
+      "postalCode": "30830",
+      "addressCountry": "ES"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 38.0211,
+      "longitude": -1.2058
+    },
+    "sameAs": [
+      "https://www.instagram.com/hellobravaes"
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.1",
+      "reviewCount": "9"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "20:30" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "20:30" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "09:00", "closes": "15:00" }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav" aria-label="Navegación principal">
+    <div class="container nav-inner">
+      <a href="#inicio" class="logo" aria-label="Brava Coffee & Brunch — Inicio">
+        <span class="logo-mark"><em>Brava</em></span>
+        <span class="logo-sub">Coffee &amp; Brunch</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Menú principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#carta">Carta</a>
+        <a href="#galeria">Galería</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <a href="tel:+34692931174" class="btn btn-primary nav-cta">
+        <svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Reservar
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <nav class="mobile-menu" id="mobileMenu" aria-hidden="true" aria-label="Menú móvil">
+      <a href="#inicio">Inicio</a>
+      <a href="#carta">Carta</a>
+      <a href="#galeria">Galería</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+      <a href="tel:+34692931174" class="btn btn-primary mobile-cta">Reservar · 692 93 11 74</a>
+      <div class="mobile-foot">C. Mayor, 71 · La Ñora, Murcia</div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============
+         Para cambiar la foto del hero:
+         1) Coloca el archivo en /img/ (ej: img/hero.jpg)
+         2) Actualiza el atributo data-hero-src de abajo
+         Mientras no haya imagen se ve un placeholder oscuro con gradiente cálido. -->
+    <section class="hero" id="inicio" aria-label="Bienvenida" data-hero-src="img/hero.jpg">
+      <div class="hero-bg" aria-hidden="true">
+        <!-- La imagen se inyecta vía JS desde data-hero-src con fetchpriority="high" -->
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <span class="eyebrow eyebrow-light reveal d1">La Ñora · Murcia · Desde 2025</span>
+        <h1 class="hero-title">
+          <span class="row reveal d2"><em>Brava</em></span>
+          <span class="row reveal d3">Coffee &amp; Brunch</span>
+        </h1>
+        <p class="hero-tagline reveal d4">Donde cada mañana tiene sabor propio.</p>
+
+        <div class="hero-ctas reveal d5">
+          <a href="#carta" class="btn btn-primary">
+            Ver la carta
+            <svg class="arr" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Brava+Coffee+and+Brunch+C.+Mayor+71+La+Ñora+Murcia"
+             target="_blank" rel="noopener" class="btn btn-outline">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Cómo llegar
+          </a>
+        </div>
+      </div>
+
+      <a href="#nosotros" class="scroll-cue reveal d6" aria-label="Bajar a la siguiente sección">
+        <span>Desliza</span>
+        <svg width="14" height="20" viewBox="0 0 14 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 1v17"/><path d="m1 12 6 6 6-6"/></svg>
+      </a>
+    </section>
+
+    <!-- ============ NOSOTROS ============ -->
+    <section class="about" id="nosotros" aria-labelledby="about-title">
+      <span class="watermark" aria-hidden="true">Brava</span>
+
+      <div class="container about-grid">
+        <div class="about-text">
+          <span class="eyebrow reveal">Nosotros</span>
+          <h2 class="section-title reveal d1" id="about-title">Una cafetería <em>de barrio</em>, hecha con cariño.</h2>
+          <p class="reveal d2">Abrimos en La Ñora con una idea sencilla: que cada desayuno sea un momento. Trabajamos con producto local, recetas escritas a mano y la certeza de que un buen café se siente desde el primer sorbo.</p>
+          <p class="reveal d3">Brava es nuestra forma de cuidar lo pequeño. El grano, la espuma, el plato que sale a la mesa, la luz que entra por la mañana. Si vienes una vez te recibimos; si vienes dos, ya sabemos cómo te gusta el café.</p>
+
+          <blockquote class="pull-quote reveal d4">
+            <span aria-hidden="true">“</span>Un café, una tostada, y el día ya empieza bien.<span aria-hidden="true">”</span>
+          </blockquote>
+
+          <div class="about-stats reveal d5">
+            <div><b>2025</b><span>Abrimos en La Ñora</span></div>
+            <div><b>100%</b><span>Recetas hechas en casa</span></div>
+            <div><b>1–10€</b><span>Cuidado, sin pretensiones</span></div>
+          </div>
+        </div>
+
+        <figure class="about-figure reveal d2">
+          <div class="about-img">
+            <!-- Para cambiar la foto: actualiza el data-src del <img> de abajo.
+                 Mientras no exista, se ve un placeholder oscuro con el borde terracota.
+                 La carga real es lazy: el JS swap data-src → src cuando entra en viewport. -->
+            <picture>
+              <img class="lazy-img"
+                   data-src="img/gallery-1.jpg"
+                   alt="Equipo de Brava Coffee & Brunch en la barra del local"
+                   loading="lazy"
+                   decoding="async" />
+            </picture>
+            <span class="about-img-overlay" aria-hidden="true"></span>
+          </div>
+          <figcaption class="about-caption">— recién hecho cada mañana —</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ CARTA ============ -->
+    <section class="menu" id="carta" aria-labelledby="menu-title">
+      <div class="container">
+        <header class="menu-head">
+          <span class="eyebrow reveal">Nuestra carta</span>
+          <h2 class="section-title reveal d1" id="menu-title">Pequeñas cosas, hechas <em>con tiempo</em>.</h2>
+          <p class="reveal d2">Una selección breve y cuidada. Cambia con la estación, con el mercado y con lo que nos apetece cocinar.</p>
+        </header>
+
+        <div class="menu-tabs reveal" role="tablist" aria-label="Categorías">
+          <button class="menu-tab is-active" role="tab" aria-selected="true" data-target="desayunos">Desayunos</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-target="cafes">Cafés</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-target="brunch">Brunch</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-target="meriendas">Meriendas</button>
+        </div>
+
+        <div class="menu-panels">
+
+          <div class="menu-panel is-active" id="panel-desayunos" role="tabpanel">
+            <article class="dish reveal"><div class="dish-top"><h3>Tostada con tomate y AOVE</h3><span class="dish-sep" aria-hidden="true"></span><span class="price">2,50 €</span></div><p>Pan artesano, tomate natural y aceite de oliva virgen extra de la tierra.</p></article>
+            <article class="dish reveal d1"><div class="dish-top"><h3>Tostada Brava</h3><span class="dish-sep" aria-hidden="true"></span><span class="price">3,80 €</span></div><p>Aguacate, queso fresco, semillas y un toque especial. La nuestra de toda la vida.</p><span class="dish-tag">La de la casa</span></article>
+            <article class="dish reveal d2"><div class="dish-top"><h3>Croissant de mantequilla</h3><span class="dish-sep" aria-hidden="true"></span><span class="price">2,20 €</span></div><p>Recién horneado cada mañana. Crujiente por fuera, tierno por dentro.</p></article>
+            <article class="dish reveal d3"><div class="dish-top"><h3>Zumo natural</h3><span class="dish-sep" aria-hidden="true"></span><span class="price">2,80 €</span></div><p>Naranja, zanahoria o combinado del día. Exprimido al momento.</p><span class="dish-tag">100% natural</span></article>
+            <article class="dish reveal d4"><div class="dish-top"><h3>Porridge de temporada</h3><span class="dish-sep" aria-hidden="true"></span><span class="price">4,50 €</span></div><p>Avena cocida lento, frutas frescas, miel y semillas tostadas.</p></article>
+            <article class="dish reveal d5"><div class="dish-top"><h3>Combo Buenos días</h3><span class="dish-sep" aria-hidden="true"></span><span class="price">6,90 €</span></div><p>Café, zumo natural y tostada a elegir. Un buen comienzo a buen precio.</p><span class="dish-tag">Recomendado</span></article>
+          </div>
+
+          <div class="menu-panel" id="panel-cafes" role="tabpanel" hidden>
+            <article class="dish reveal"><div class="dish-top"><h3>Café solo</h3><span class="dish-sep" aria-hidden="true"></span><span class="price">1,40 €</span></div><p>Granos seleccionados, tueste artesano. Extracción corta, intensa, redonda.</p></article>
+            <article class="dish reveal d1"><div class="dish-top"><h3>Cortado</h3><span class="dish-sep" aria-hidden="true"></span><span class="price">1,60 €</span></div><p>Equilibrio perfecto entre espresso y un toque de leche caliente.</p><span class="dish-tag">Clásico Brava</span></article>
+            <article class="dish reveal d2"><div class="dish-top"><h3>Latte</h3><span class="dish-sep" aria-hidden="true"></span><span class="price">2,80 €</span></div><p>Con leche cremosa o vegetal. Arte latte hecho a mano cada vez.</p></article>
+            <article class="dish reveal d3"><div class="dish-top"><h3>Capuchino</h3><span class="dish-sep" aria-hidden="true"></span><span class="price">2,80 €</span></div><p>Tres partes en armonía, con cacao espolvoreado por encima.</p></article>
+            <article class="dish reveal d4"><div class="dish-top"><h3>Café con leche</h3><span class="dish-sep" aria-hidden="true"></span><span class="price">1,80 €</span></div><p>El clásico de siempre, con buen grano y leche entera fresca.</p></article>
+            <article class="dish reveal d5"><div class="dish-top"><h3>Té e infusiones</h3><span class="dish-sep" aria-hidden="true"></span><span class="price">2,20 €</span></div><p>Selección artesana en hebra: rooibos, menta, verde, matcha y rotaciones.</p></article>
+          </div>
+
+          <div class="menu-panel" id="panel-brunch" role="tabpanel" hidden>
+            <article class="dish reveal"><div class="dish-top"><h3>Huevos bravos</h3><span class="dish-sep" aria-hidden="true"></span><span class="price">8,50 €</span></div><p>Huevos revueltos con setas, trufa y pan tostado de masa madre.</p><span class="dish-tag">Solo fines de semana</span></article>
+            <article class="dish reveal d1"><div class="dish-top"><h3>Bowl verde</h3><span class="dish-sep" aria-hidden="true"></span><span class="price">7,80 €</span></div><p>Espinacas, aguacate, granola, semillas y vinagreta cítrica.</p></article>
+            <article class="dish reveal d2"><div class="dish-top"><h3>Tosta de salmón</h3><span class="dish-sep" aria-hidden="true"></span><span class="price">8,20 €</span></div><p>Salmón ahumado, queso crema, alcaparras y eneldo fresco.</p></article>
+            <article class="dish reveal d3"><div class="dish-top"><h3>Pancakes caseros</h3><span class="dish-sep" aria-hidden="true"></span><span class="price">7,50 €</span></div><p>Tortitas esponjosas con sirope de arce, frutos rojos y nata fresca.</p><span class="dish-tag">Favorito</span></article>
+            <article class="dish reveal d4"><div class="dish-top"><h3>Menú brunch completo</h3><span class="dish-sep" aria-hidden="true"></span><span class="price">14,00 €</span></div><p>Bebida + principal + postre del día. La forma redonda de empezar el sábado.</p><span class="dish-tag">Sin reserva</span></article>
+            <article class="dish reveal d5"><div class="dish-top"><h3>Hummus con verduras</h3><span class="dish-sep" aria-hidden="true"></span><span class="price">6,90 €</span></div><p>Hummus casero de garbanzo, crudités de temporada y pan de pita.</p><span class="dish-tag dish-tag--vegan">Vegano</span></article>
+          </div>
+
+          <div class="menu-panel" id="panel-meriendas" role="tabpanel" hidden>
+            <article class="dish reveal"><div class="dish-top"><h3>Bizcocho del día</h3><span class="dish-sep" aria-hidden="true"></span><span class="price">2,80 €</span></div><p>Hecho en casa, cambia según temporada. Pregunta por el de hoy.</p></article>
+            <article class="dish reveal d1"><div class="dish-top"><h3>Carrot cake</h3><span class="dish-sep" aria-hidden="true"></span><span class="price">4,20 €</span></div><p>Capas de bizcocho de zanahoria con frosting de queso crema.</p><span class="dish-tag">Receta de la casa</span></article>
+            <article class="dish reveal d2"><div class="dish-top"><h3>Brownie con helado</h3><span class="dish-sep" aria-hidden="true"></span><span class="price">4,50 €</span></div><p>Tibio, fundente, con helado de vainilla artesano por encima.</p></article>
+            <article class="dish reveal d3"><div class="dish-top"><h3>Cheesecake</h3><span class="dish-sep" aria-hidden="true"></span><span class="price">4,20 €</span></div><p>Suave y cremoso, base de galleta y un hilo de mermelada del día.</p></article>
+            <article class="dish reveal d4"><div class="dish-top"><h3>Chocolate caliente</h3><span class="dish-sep" aria-hidden="true"></span><span class="price">3,20 €</span></div><p>Chocolate negro derretido despacio, con nata o sin ella. Para días de frío.</p></article>
+            <article class="dish reveal d5"><div class="dish-top"><h3>Galleta gigante</h3><span class="dish-sep" aria-hidden="true"></span><span class="price">2,50 €</span></div><p>Recién hecha, con chocolate en trozos. Para acompañar el café.</p></article>
+          </div>
+
+        </div>
+
+        <p class="menu-note reveal">— Carta sujeta a cambios según temporada y disponibilidad —</p>
+      </div>
+    </section>
+
+    <!-- ============ GALERÍA ============ -->
+    <section class="gallery" id="galeria" aria-labelledby="gallery-title">
+      <div class="container">
+        <header class="gallery-head">
+          <span class="eyebrow reveal">Galería</span>
+          <h2 class="section-title reveal d1" id="gallery-title">El rincón <em>fotografiado</em> antes del primer sorbo.</h2>
+          <p class="reveal d2">Pequeños momentos de Brava: la luz de la mañana, el plato recién servido, los detalles que cuidamos para ti.</p>
+        </header>
+
+        <!-- Galería: 9 slots con CSS Grid (grid-auto-rows + spans para look masonry).
+             Cada item tiene un data-src; cuando coloques la foto real en /img/, se carga
+             vía IntersectionObserver. Mientras tanto, se ve un placeholder oscuro coherente. -->
+        <div class="masonry">
+          <figure class="m-item reveal"><picture><img class="lazy-img" data-src="img/gallery-2.jpg" alt="Bagel de semillas con salmón ahumado, aguacate y queso crema" loading="lazy" decoding="async" /></picture><figcaption>Bagel de salmón</figcaption></figure>
+          <figure class="m-item reveal d1"><picture><img class="lazy-img" data-src="img/gallery-3.jpg" alt="Bandeja de madera con bocadillo de carne mechada y zumo de zanahoria" loading="lazy" decoding="async" /></picture><figcaption>Plato del día</figcaption></figure>
+          <figure class="m-item reveal d2"><picture><img class="lazy-img" data-src="img/gallery-4.jpg" alt="Smoothie de fresa con logo Brava sostenido en una calle de La Ñora" loading="lazy" decoding="async" /></picture><figcaption>Smoothie para llevar</figcaption></figure>
+          <figure class="m-item reveal"><picture><img class="lazy-img" data-src="img/gallery-5.jpg" alt="Café con latte art y porción de tarta de queso sobre mesa de madera" loading="lazy" decoding="async" /></picture><figcaption>Café &amp; tarta</figcaption></figure>
+          <figure class="m-item reveal d1"><picture><img class="lazy-img" data-src="img/gallery-6.jpg" alt="Torrija casera con chocolate fundido y nueces sobre plato azul" loading="lazy" decoding="async" /></picture><figcaption>Torrija de la casa</figcaption></figure>
+          <figure class="m-item reveal d2"><picture><img class="lazy-img" data-src="img/gallery-7.jpg" alt="Wraps de masa madre con pesto verde y queso curado" loading="lazy" decoding="async" /></picture><figcaption>Wraps con pesto</figcaption></figure>
+          <figure class="m-item reveal"><picture><img class="lazy-img" data-src="img/gallery-8.jpg" alt="Vaso de matcha latte con espuma de leche y polvo de matcha" loading="lazy" decoding="async" /></picture><figcaption>Matcha del día</figcaption></figure>
+          <figure class="m-item reveal d1"><picture><img class="lazy-img" data-src="img/gallery-9.jpg" alt="Fachada de Brava con cartel sobre pared verde y flores blancas" loading="lazy" decoding="async" /></picture><figcaption>Nuestra fachada</figcaption></figure>
+          <figure class="m-item reveal d2"><picture><img class="lazy-img" data-src="img/gallery-10.jpg" alt="Tosta con hummus, láminas de aguacate y semillas de sésamo negro" loading="lazy" decoding="async" /></picture><figcaption>Tosta de aguacate</figcaption></figure>
+        </div>
+
+        <div class="ig-cta reveal">
+          <a href="https://www.instagram.com/hellobravaes" target="_blank" rel="noopener" class="ig-link">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            <span>Síguenos en <b>@hellobravaes</b></span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RESEÑAS ============ -->
+    <section class="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <header class="reviews-head">
+          <div>
+            <span class="eyebrow reveal">Reseñas</span>
+            <h2 class="section-title reveal d1" id="reviews-title">Lo que dicen quienes <em>ya volvieron</em>.</h2>
+          </div>
+          <div class="rating reveal d2">
+            <div class="rating-num">4.1</div>
+            <div class="rating-meta">
+              <div class="stars" id="ratingStars" aria-label="4.1 de 5 estrellas"></div>
+              <span>9 reseñas en Google</span>
+            </div>
+          </div>
+        </header>
+
+        <div class="review-grid">
+          <article class="review reveal d1">
+            <div class="stars" data-stars="5" aria-label="5 de 5 estrellas"></div>
+            <blockquote>El mejor desayuno de La Ñora sin duda. Las tostadas están increíbles y el café es de los mejores que he probado en mucho tiempo. El local es precioso y se nota que hay mucho cariño en cada detalle.</blockquote>
+            <div class="who"><span class="avatar">M</span><div><b>María G.</b><span>Hace 2 semanas</span></div></div>
+          </article>
+
+          <article class="review reveal d2">
+            <div class="stars" data-stars="5" aria-label="5 de 5 estrellas"></div>
+            <blockquote>Acaban de abrir y ya son mi sitio favorito para desayunar. Trato cercano, productos frescos y un ambiente que te hace querer quedarte toda la mañana.</blockquote>
+            <div class="who"><span class="avatar">C</span><div><b>Carlos M.</b><span>Hace 1 mes</span></div></div>
+          </article>
+
+          <article class="review reveal d3">
+            <div class="stars" data-stars="4" aria-label="4 de 5 estrellas"></div>
+            <blockquote>Descubrí Brava por casualidad y fue un auténtico hallazgo. La tosta de aguacate y el latte son espectaculares. Muy recomendable.</blockquote>
+            <div class="who"><span class="avatar">A</span><div><b>Ana R.</b><span>Hace 3 semanas</span></div></div>
+          </article>
+        </div>
+
+        <div class="review-cta reveal">
+          <p>¿Has venido a vernos? Tu opinión nos ayuda a seguir cuidando cada detalle.</p>
+          <a href="https://www.google.com/maps/search/?api=1&query=Brava+Coffee+and+Brunch+La+Ñora+Murcia" target="_blank" rel="noopener" class="btn btn-primary">
+            Déjanos tu reseña
+            <svg class="arr" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO + MAPA ============ -->
+    <section class="contact" id="contacto" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+
+        <div class="contact-info">
+          <span class="eyebrow reveal">Visítanos</span>
+          <h2 class="section-title reveal d1" id="contact-title">Te esperamos en <em>la Mayor</em>, 71.</h2>
+          <p class="reveal d2">A un paso de la plaza, con luz de mañana y olor a café recién hecho. Sin reserva, como toda buena cafetería de barrio.</p>
+
+          <div class="reveal d3" id="openIndicator"></div>
+
+          <div class="contact-actions reveal d4">
+            <a href="tel:+34692931174" class="phone-big" aria-label="Llamar a Brava">
+              <span class="ic" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+              <span class="num">692 93 11 74</span>
+            </a>
+
+            <a href="https://www.google.com/maps/search/?api=1&query=Brava+Coffee+and+Brunch+C.+Mayor+71+La+Ñora+Murcia"
+               target="_blank" rel="noopener"
+               class="btn btn-ghost maps-btn"
+               aria-label="Abrir Brava Coffee & Brunch en Google Maps">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Ver en Google Maps
+              <span class="arr" aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <dl class="hours reveal d5" id="hoursList">
+            <div data-day="1"><dt>Lunes</dt><dd>8:00 — 20:30</dd></div>
+            <div data-day="2"><dt>Martes</dt><dd>8:00 — 20:30</dd></div>
+            <div data-day="3"><dt>Miércoles</dt><dd>8:00 — 20:30</dd></div>
+            <div data-day="4"><dt>Jueves</dt><dd>8:00 — 20:30</dd></div>
+            <div data-day="5"><dt>Viernes</dt><dd>8:00 — 20:30</dd></div>
+            <div data-day="6"><dt>Sábado</dt><dd>9:00 — 20:30</dd></div>
+            <div data-day="0"><dt>Domingo</dt><dd>9:00 — 15:00</dd></div>
+          </dl>
+
+          <a href="https://www.instagram.com/hellobravaes" target="_blank" rel="noopener" class="ig-inline reveal d6">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            @hellobravaes
+          </a>
+        </div>
+
+        <div class="map-wrap reveal d2">
+          <iframe
+            class="map"
+            src="https://www.google.com/maps?q=C.+Mayor+71,+30830+La+Ñora,+Murcia&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Mapa de Brava Coffee & Brunch en La Ñora"
+            allowfullscreen></iframe>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" aria-labelledby="footer-brand">
+    <div class="container footer-grid">
+      <div>
+        <a href="#inicio" class="logo logo-light" id="footer-brand">
+          <span class="logo-mark"><em>Brava</em></span>
+          <span class="logo-sub">Coffee &amp; Brunch</span>
+        </a>
+        <p>Donde cada mañana tiene sabor propio. Cafetería de barrio en La Ñora, Murcia.</p>
+        <div class="socials">
+          <a href="https://www.instagram.com/hellobravaes" target="_blank" rel="noopener" aria-label="Instagram de Brava">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="tel:+34692931174" aria-label="Llamar a Brava">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Brava+Coffee+and+Brunch+C.+Mayor+71+La+Ñora+Murcia" target="_blank" rel="noopener" aria-label="Ver en Google Maps">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#carta">Carta</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li>C. Mayor, 71</li>
+          <li>30830 La Ñora, Murcia</li>
+          <li><a href="tel:+34692931174">692 93 11 74</a></li>
+          <li><a href="https://www.instagram.com/hellobravaes" target="_blank" rel="noopener">@hellobravaes</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="footerYear">2025</span> Brava Coffee &amp; Brunch · La Ñora, Murcia</span>
+      <span>Diseño web por <a href="#">Estudio</a></span>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
